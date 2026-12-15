@@ -1,0 +1,416 @@
+[
+  {
+    "objectID": "Z_final.html",
+    "href": "Z_final.html",
+    "title": "Final",
+    "section": "",
+    "text": "Monday, May 3rd, at 11:00 am",
+    "crumbs": [
+      "Final"
+    ]
+  },
+  {
+    "objectID": "Z_final.html#length-topics",
+    "href": "Z_final.html#length-topics",
+    "title": "Final",
+    "section": "Length & Topics",
+    "text": "Length & Topics\n\nSubmit a paper of minimum of 3500 words.\n\nFailure to meet length minimums will be regarded as a failed final and a maximum course grade of a C.\n\nAddress each of these seven (7) questions with a minimum of 500 words in the context of the paper.\n\nHow do you define “big data and human-centered computing” related to AI? (500+)\n\nDo you regard AI as “big data”? (500+)\nDo you regard AI as “human-centered”? (500+)\n\nHow do you define “democratic institutions” related to AI? (500+)\n\nDo you find AI strengthens or weakens democratic institutions? (500+)\n\nHow do you define “climate change” related to AI? (500+)\n\nDo you find AI exacerbates or mitigates anthropogenic climate change? (500+)\n\n\nYou may write a single cohesive paper or 7 distinct smaller pieces, but combine them all in one document for submission.\n\n\nEarly submissions\n\nFor every 24 hours early your assignment is turned in, you may reduce each sections’ minimum word count by 50 words.\n\nBy 11:00 AM on Fri., Apr 30: 350 words each, 2450 total.\nBy 11:00 AM on Sat., May 02: 400 words each, 2800 total.\nBy 11:00 AM on Sun., May 01: 450 words each, 3150 total.\n\n\n\n\nLate Submissions\n\nLate submissions will not be accepted.\n\nA missing submission on Monday, May 3rd, at 11:00 am will result in a failed final and a maximum course grade of a C.",
+    "crumbs": [
+      "Final"
+    ]
+  },
+  {
+    "objectID": "Z_final.html#citations",
+    "href": "Z_final.html#citations",
+    "title": "Final",
+    "section": "Citations",
+    "text": "Citations\n\nYou must cite each of the following:\n\n“AI is an Ethical Nightmare” - Philosophy Tube\n“The Thinking Game” - Google DeepMind\n“Google Threatens Water Supply of Drought-Stricken Town” - More Perfect Union\n“Residents consider what Google data center expansion means in The Dalles” - KPTV FOX 12 | Local news, weather Portland, Oregon\n“Salmon People: The Fight to Preserve a Way of Life” - Oregon Field Guide\n“Timnit Gebru: Is AI racist and antidemocratic?” - Talk to Al Jazeera\n\nInclude an exact quote and the relevant context.\nInclude at least one exact quote with citation when answering each of the 7 questions.\n\nYou may use external sources other than these to support your perspective.\n\nYou are welcome to include other citations; these constitute the minimum.\n\nMinimum: 7 quotations.\nMinimum: 1 quotation per section.\nMinimum: Quote each of the above 6 sources at least once.\n\nI am ambivalent about citation style, but if I were you I would include text in quotations with a hyperlink to a video with a timestamp.\nHere is an example:\n\nIt has quotation marks.\nIt has a hyperlink to an original source.\nSince the original source is a video, it includes a time-stamp (13215s).\nHere is the full link text, for reference: https://www.youtube.com/watch?v=yDp3cB5fHXQ&t=13215s\n\n\n\n“The hot new tool in the stealing tools box is ‘Generative AI’ like ChatGPT, Stable Diffusion, or Midjourney, which produce new art or words on command using a process known as ‘stealing’. Sorry, that’s an over-simplification. The process is called, um  ‘complicated stealing’.”\n\n\nYou are not required to cite only videos.\n\n\n“Capital is dead labour, that, vampire-like, only lives by sucking living labour, and lives the more, the more labour it sucks. The time during which the labourer works, is the time during which the capitalist consumes the labour-power he has purchased of him.”",
+    "crumbs": [
+      "Final"
+    ]
+  },
+  {
+    "objectID": "Z_final.html#structure",
+    "href": "Z_final.html#structure",
+    "title": "Final",
+    "section": "Structure",
+    "text": "Structure\n\nEach of the 7 questions, which you answer, must be answer with minimally the follow.\n\nA thesis statement of approximately 140-280 characters stating your view on the question.\nA supporting citation, either from the 6 sources provided above, some other content of the course, or a source you find yourself.",
+    "crumbs": [
+      "Final"
+    ]
+  },
+  {
+    "objectID": "00_turing.html",
+    "href": "00_turing.html",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Sketchnote by Tomomi Imura. Edits by Prof. Calvin\n\n\n\n\n\n\n\n\nWorking Definition\n\n\n\nArtificial Intelligence is a scientific discipline that studies how we can make computers exhibit intelligent behavior, e.g. do those things that human beings are good at doing.\n\n\n\nScientific - uses experimentation, publication, and falsification.\nComputers - based on the existing fields of computer science but also linguistics, philosophy, mathematics, and physics (or perhaps electrical engineering)\nHumans - measured against a human baseline\n\n\n\n\n\nOriginally, programming was discovered by Ada Lovelace to operate on numbers following a well-defined procedure - an algorithm - like a recipe or knitting pattern.\nModern computers are theoretical identical (through practically quite distinct)\nThus it is possible to program a computer to do something if we know the exact sequence of steps that we need to do in order to achieve the goal.\n\n\n\n\n\n\n\nPhoto by Vickie Soshnikova\n\n\n\n\nDefining the age of a person from their photograph is a task that cannot be explicitly programmed\n\nWe do not know how we come up with a number inside our head when we do it!\nOftentimes we wish to avoid estimating age…\n\nHire/fire decisions, most notably!\n\n\n\n\n\n\n\n\nElowah Falls\n\n\nFairy Falls\n\n\n\n\n\n\n\nThere are some tasks that we do not explicitly know how to solve.\nConsider determining the age of a person from their photograph.\nWe somehow learn to do it, because we have seen many examples of people of different age, but we cannot explicitly explain how we do it, nor can we program the computer to do it.\nThis is exactly the kind of task that are of interest to Artificial Intelligence (AI for short).\n\n\n\n\n✅ Think of some tasks that one may wish to offload to AI.\n\nConsider the fields like education, politics, medicine, and the arts.\nHow are these fields interacting today with AI?\nWho benefits from the use of AI and who pays the costs?\n\n\n\n\n\nEarly AI research differentiated two forms of AI\nDicussion of the forms has become a much more popular distinction with the emergence of entreprise grade chatbots beginning with OpenAI ChatGPT\n\n\n\n\n\n\n\n\n\n\n\nWeak AI\nStrong AI\n\n\n\n\nWeak AI refers to AI systems that are designed and trained for a specific task or a narrow set of tasks.\nStrong AI, or Artificial General Intelligence (AGI), refers to AI systems with human-level intelligence and understanding.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeak AI\nStrong AI\n\n\n\n\nThese AI systems are not generally intelligent; they excel in performing a predefined task but lack true understanding or consciousness.\nThese AI systems have the ability to perform any intellectual task that a human being can do, adapt to different domains, and possess a form of consciousness or self-awareness.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeak AI\nStrong AI\n\n\n\n\nExamples of weak AI include virtual assistants like Siri or Alexa, recommendation algorithms used by streaming services, and chatbots that are designed for specific customer service tasks.\nAchieving Strong AI is a long-term goal of AI research and would require the development of AI systems that can reason, learn, understand, and adapt across a wide range of tasks and contexts.\n\n\n\n\n\n\n\n\n\n\n\n\n\nWeak AI\nStrong AI\n\n\n\n\nWeak AI is highly specialized and does not possess human-like cognitive abilities or general problem-solving capabilities beyond its narrow domain.\nStrong AI is currently a theoretical concept, and no AI system has reached this level of general intelligence.\n\n\n\n\n\n\n\nOne of the problems when dealing with the term “Intelligence” is that there is no clear definition of this term.\nOne can argue that intelligence is connected to abstract thinking, or to self-awareness, but we cannot properly define it.\n\n\n\n\n\n\n\nPhoto by Prof. Calvin\n\nTo see the ambiguity, try answering a question: “Is this cat (Ursula) intelligent?”\n\n(She is)\n(She is VERY smart)\n\n\n\n\n\n\n\nDifferent people tend to give different answers to this question, as there is no universally accepted test to prove the assertion is true or not.\nAnd if you think there is - try an IQ test… What could go wrong.\n\n\n\n\n\nIt is common for IQ to enter conversations as a throwaway line in discussion of AI.\n\nConfronting scientific racism in psychology: Lessons from evolutionary biology and genetics.\nHow White nationalists mobilize genetics: From genetic ancestry and human biodiversity to counterscience and metapolitics\nScientific Racism and North American Psychology\n\n\n\n\n\n✅ Think for a minute about how you define intelligence.\n\nIs a crow who can solve a maze and get at some food intelligent?\nIs a traffic light intelligent?\nIs an ecosystem intelligent?\nIs a character in a novel or play?\n\n\n\n\n\nWhen speaking about AI we need to have some way to tell if we have created a truly intelligent system.\nAlan Turing proposed a way called a Turing Test, which also acts like a definition of intelligence.\n\nAlan Turing the 🐐\n\nThe test compares a given system to something inherently intelligent - a real human being, and because any automatic comparison can be bypassed by a computer program, we use a human interrogator.\n\n\n\n\n\nTuring, by cracking the enigma code used by Nazi war criminals, can be regarded as almost single-handedly winning the Western front for the allies in WWII.\nTuring was prosecuted by the British Empire for his sexuality until his death at 41 in 1953.\nAsk me how I feel about this but not during class.\n\n\n\n\n\nOne path to intelligence? Cheat!\n\n\nA chat-bot called Eugene Goostman, developed in St. Petersburg, came close to passing the Turing test in 2014 by using a clever personality trick. It announced up front that it was a 13-year old Ukrainian boy, which would explain the lack of knowledge and some discrepancies in the text. The bot convinced 30% of the judges that it was human after a 5 minute dialogue, a metric that Turing believed a machine would be able to pass by 2000. However, one should understand that this does not indicate that we have created an intelligent system, or that a computer system has fooled the human interrogator - the system didn’t fool the humans, but rather the bot creators did!\n\n✅ Have you ever been fooled by a chat bot into thinking that you are speaking to a human? How did it convince you?\n\n\n\n\nBring a computer with internet access on Wednesday.\nJoin the Discord - I owe you an email.\nCheck out the syllabus",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#what-is-ai",
+    "href": "00_turing.html#what-is-ai",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Working Definition\n\n\n\nArtificial Intelligence is a scientific discipline that studies how we can make computers exhibit intelligent behavior, e.g. do those things that human beings are good at doing.\n\n\n\nScientific - uses experimentation, publication, and falsification.\nComputers - based on the existing fields of computer science but also linguistics, philosophy, mathematics, and physics (or perhaps electrical engineering)\nHumans - measured against a human baseline",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#computers",
+    "href": "00_turing.html#computers",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Originally, programming was discovered by Ada Lovelace to operate on numbers following a well-defined procedure - an algorithm - like a recipe or knitting pattern.\nModern computers are theoretical identical (through practically quite distinct)\nThus it is possible to program a computer to do something if we know the exact sequence of steps that we need to do in order to achieve the goal.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#how-many-years-old",
+    "href": "00_turing.html#how-many-years-old",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Photo by Vickie Soshnikova",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#intelligence",
+    "href": "00_turing.html#intelligence",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Defining the age of a person from their photograph is a task that cannot be explicitly programmed\n\nWe do not know how we come up with a number inside our head when we do it!\nOftentimes we wish to avoid estimating age…\n\nHire/fire decisions, most notably!",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#which-is-more-beautiful",
+    "href": "00_turing.html#which-is-more-beautiful",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Elowah Falls\n\n\nFairy Falls",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#intelligence-1",
+    "href": "00_turing.html#intelligence-1",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "There are some tasks that we do not explicitly know how to solve.\nConsider determining the age of a person from their photograph.\nWe somehow learn to do it, because we have seen many examples of people of different age, but we cannot explicitly explain how we do it, nor can we program the computer to do it.\nThis is exactly the kind of task that are of interest to Artificial Intelligence (AI for short).",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#thinkpairshare",
+    "href": "00_turing.html#thinkpairshare",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "✅ Think of some tasks that one may wish to offload to AI.\n\nConsider the fields like education, politics, medicine, and the arts.\nHow are these fields interacting today with AI?\nWho benefits from the use of AI and who pays the costs?",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#weak-ai-vs.-strong-ai",
+    "href": "00_turing.html#weak-ai-vs.-strong-ai",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Early AI research differentiated two forms of AI\nDicussion of the forms has become a much more popular distinction with the emergence of entreprise grade chatbots beginning with OpenAI ChatGPT",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#section",
+    "href": "00_turing.html#section",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nWeak AI refers to AI systems that are designed and trained for a specific task or a narrow set of tasks.\nStrong AI, or Artificial General Intelligence (AGI), refers to AI systems with human-level intelligence and understanding.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#section-1",
+    "href": "00_turing.html#section-1",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nThese AI systems are not generally intelligent; they excel in performing a predefined task but lack true understanding or consciousness.\nThese AI systems have the ability to perform any intellectual task that a human being can do, adapt to different domains, and possess a form of consciousness or self-awareness.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#section-2",
+    "href": "00_turing.html#section-2",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nExamples of weak AI include virtual assistants like Siri or Alexa, recommendation algorithms used by streaming services, and chatbots that are designed for specific customer service tasks.\nAchieving Strong AI is a long-term goal of AI research and would require the development of AI systems that can reason, learn, understand, and adapt across a wide range of tasks and contexts.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#section-3",
+    "href": "00_turing.html#section-3",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nWeak AI is highly specialized and does not possess human-like cognitive abilities or general problem-solving capabilities beyond its narrow domain.\nStrong AI is currently a theoretical concept, and no AI system has reached this level of general intelligence.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#definitions",
+    "href": "00_turing.html#definitions",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "One of the problems when dealing with the term “Intelligence” is that there is no clear definition of this term.\nOne can argue that intelligence is connected to abstract thinking, or to self-awareness, but we cannot properly define it.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#intelligence-2",
+    "href": "00_turing.html#intelligence-2",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Photo by Prof. Calvin\n\nTo see the ambiguity, try answering a question: “Is this cat (Ursula) intelligent?”\n\n(She is)\n(She is VERY smart)",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#consider",
+    "href": "00_turing.html#consider",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Different people tend to give different answers to this question, as there is no universally accepted test to prove the assertion is true or not.\nAnd if you think there is - try an IQ test… What could go wrong.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#by-the-way",
+    "href": "00_turing.html#by-the-way",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "It is common for IQ to enter conversations as a throwaway line in discussion of AI.\n\nConfronting scientific racism in psychology: Lessons from evolutionary biology and genetics.\nHow White nationalists mobilize genetics: From genetic ancestry and human biodiversity to counterscience and metapolitics\nScientific Racism and North American Psychology",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#thinkpairshare-1",
+    "href": "00_turing.html#thinkpairshare-1",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "✅ Think for a minute about how you define intelligence.\n\nIs a crow who can solve a maze and get at some food intelligent?\nIs a traffic light intelligent?\nIs an ecosystem intelligent?\nIs a character in a novel or play?",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#the-turing-test",
+    "href": "00_turing.html#the-turing-test",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "When speaking about AI we need to have some way to tell if we have created a truly intelligent system.\nAlan Turing proposed a way called a Turing Test, which also acts like a definition of intelligence.\n\nAlan Turing the 🐐\n\nThe test compares a given system to something inherently intelligent - a real human being, and because any automatic comparison can be bypassed by a computer program, we use a human interrogator.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#aside-on-turing",
+    "href": "00_turing.html#aside-on-turing",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Turing, by cracking the enigma code used by Nazi war criminals, can be regarded as almost single-handedly winning the Western front for the allies in WWII.\nTuring was prosecuted by the British Empire for his sexuality until his death at 41 in 1953.\nAsk me how I feel about this but not during class.",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#eugene-goostman",
+    "href": "00_turing.html#eugene-goostman",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "One path to intelligence? Cheat!\n\n\nA chat-bot called Eugene Goostman, developed in St. Petersburg, came close to passing the Turing test in 2014 by using a clever personality trick. It announced up front that it was a 13-year old Ukrainian boy, which would explain the lack of knowledge and some discrepancies in the text. The bot convinced 30% of the judges that it was human after a 5 minute dialogue, a metric that Turing believed a machine would be able to pass by 2000. However, one should understand that this does not indicate that we have created an intelligent system, or that a computer system has fooled the human interrogator - the system didn’t fool the humans, but rather the bot creators did!\n\n✅ Have you ever been fooled by a chat bot into thinking that you are speaking to a human? How did it convince you?",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.html#syllabus",
+    "href": "00_turing.html#syllabus",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Bring a computer with internet access on Wednesday.\nJoin the Discord - I owe you an email.\nCheck out the syllabus",
+    "crumbs": [
+      "Ada & Alan"
+    ]
+  },
+  {
+    "objectID": "00_turing.rjs.html#what-is-ai",
+    "href": "00_turing.rjs.html#what-is-ai",
+    "title": "Ada & Alan",
+    "section": "What is AI?",
+    "text": "What is AI?\n\n\n\n\n\n\nWorking Definition\n\n\nArtificial Intelligence is a scientific discipline that studies how we can make computers exhibit intelligent behavior, e.g. do those things that human beings are good at doing.\n\n\n\n\nScientific - uses experimentation, publication, and falsification.\nComputers - based on the existing fields of computer science but also linguistics, philosophy, mathematics, and physics (or perhaps electrical engineering)\nHumans - measured against a human baseline"
+  },
+  {
+    "objectID": "00_turing.rjs.html#computers",
+    "href": "00_turing.rjs.html#computers",
+    "title": "Ada & Alan",
+    "section": "Computers",
+    "text": "Computers\n\nOriginally, programming was discovered by Ada Lovelace to operate on numbers following a well-defined procedure - an algorithm - like a recipe or knitting pattern.\nModern computers are theoretical identical (through practically quite distinct)\nThus it is possible to program a computer to do something if we know the exact sequence of steps that we need to do in order to achieve the goal."
+  },
+  {
+    "objectID": "00_turing.rjs.html#how-many-years-old",
+    "href": "00_turing.rjs.html#how-many-years-old",
+    "title": "Ada & Alan",
+    "section": "How many years old?",
+    "text": "How many years old?\n\n\n\nPhoto by Vickie Soshnikova"
+  },
+  {
+    "objectID": "00_turing.rjs.html#intelligence",
+    "href": "00_turing.rjs.html#intelligence",
+    "title": "Ada & Alan",
+    "section": "Intelligence?",
+    "text": "Intelligence?\n\nDefining the age of a person from their photograph is a task that cannot be explicitly programmed\n\nWe do not know how we come up with a number inside our head when we do it!\nOftentimes we wish to avoid estimating age…\n\nHire/fire decisions, most notably!"
+  },
+  {
+    "objectID": "00_turing.rjs.html#which-is-more-beautiful",
+    "href": "00_turing.rjs.html#which-is-more-beautiful",
+    "title": "Ada & Alan",
+    "section": "Which is more beautiful?",
+    "text": "Which is more beautiful?\n\n\nElowah Falls\n\n\nFairy Falls"
+  },
+  {
+    "objectID": "00_turing.rjs.html#intelligence-1",
+    "href": "00_turing.rjs.html#intelligence-1",
+    "title": "Ada & Alan",
+    "section": "Intelligence?",
+    "text": "Intelligence?\n\nThere are some tasks that we do not explicitly know how to solve.\nConsider determining the age of a person from their photograph.\nWe somehow learn to do it, because we have seen many examples of people of different age, but we cannot explicitly explain how we do it, nor can we program the computer to do it.\nThis is exactly the kind of task that are of interest to Artificial Intelligence (AI for short)."
+  },
+  {
+    "objectID": "00_turing.rjs.html#thinkpairshare",
+    "href": "00_turing.rjs.html#thinkpairshare",
+    "title": "Ada & Alan",
+    "section": "Think/Pair/Share",
+    "text": "Think/Pair/Share\n✅ Think of some tasks that one may wish to offload to AI.\n\nConsider the fields like education, politics, medicine, and the arts.\nHow are these fields interacting today with AI?\nWho benefits from the use of AI and who pays the costs?"
+  },
+  {
+    "objectID": "00_turing.rjs.html#weak-ai-vs.-strong-ai",
+    "href": "00_turing.rjs.html#weak-ai-vs.-strong-ai",
+    "title": "Ada & Alan",
+    "section": "Weak AI vs. Strong AI",
+    "text": "Weak AI vs. Strong AI\n\nEarly AI research differentiated two forms of AI\nDicussion of the forms has become a much more popular distinction with the emergence of entreprise grade chatbots beginning with OpenAI ChatGPT"
+  },
+  {
+    "objectID": "00_turing.rjs.html#section",
+    "href": "00_turing.rjs.html#section",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nWeak AI refers to AI systems that are designed and trained for a specific task or a narrow set of tasks.\nStrong AI, or Artificial General Intelligence (AGI), refers to AI systems with human-level intelligence and understanding."
+  },
+  {
+    "objectID": "00_turing.rjs.html#section-1",
+    "href": "00_turing.rjs.html#section-1",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nThese AI systems are not generally intelligent; they excel in performing a predefined task but lack true understanding or consciousness.\nThese AI systems have the ability to perform any intellectual task that a human being can do, adapt to different domains, and possess a form of consciousness or self-awareness."
+  },
+  {
+    "objectID": "00_turing.rjs.html#section-2",
+    "href": "00_turing.rjs.html#section-2",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nExamples of weak AI include virtual assistants like Siri or Alexa, recommendation algorithms used by streaming services, and chatbots that are designed for specific customer service tasks.\nAchieving Strong AI is a long-term goal of AI research and would require the development of AI systems that can reason, learn, understand, and adapt across a wide range of tasks and contexts."
+  },
+  {
+    "objectID": "00_turing.rjs.html#section-3",
+    "href": "00_turing.rjs.html#section-3",
+    "title": "Ada & Alan",
+    "section": "",
+    "text": "Weak AI\nStrong AI\n\n\n\n\nWeak AI is highly specialized and does not possess human-like cognitive abilities or general problem-solving capabilities beyond its narrow domain.\nStrong AI is currently a theoretical concept, and no AI system has reached this level of general intelligence."
+  },
+  {
+    "objectID": "00_turing.rjs.html#definitions",
+    "href": "00_turing.rjs.html#definitions",
+    "title": "Ada & Alan",
+    "section": "Definitions",
+    "text": "Definitions\n\nOne of the problems when dealing with the term “Intelligence” is that there is no clear definition of this term.\nOne can argue that intelligence is connected to abstract thinking, or to self-awareness, but we cannot properly define it."
+  },
+  {
+    "objectID": "00_turing.rjs.html#intelligence-2",
+    "href": "00_turing.rjs.html#intelligence-2",
+    "title": "Ada & Alan",
+    "section": "Intelligence?",
+    "text": "Intelligence?\n\n\n\nPhoto by Prof. Calvin\n\nTo see the ambiguity, try answering a question: “Is this cat (Ursula) intelligent?”\n\n(She is)\n(She is VERY smart)"
+  },
+  {
+    "objectID": "00_turing.rjs.html#consider",
+    "href": "00_turing.rjs.html#consider",
+    "title": "Ada & Alan",
+    "section": "Consider…",
+    "text": "Consider…\n\nDifferent people tend to give different answers to this question, as there is no universally accepted test to prove the assertion is true or not.\nAnd if you think there is - try an IQ test… What could go wrong."
+  },
+  {
+    "objectID": "00_turing.rjs.html#by-the-way",
+    "href": "00_turing.rjs.html#by-the-way",
+    "title": "Ada & Alan",
+    "section": "By the way…",
+    "text": "By the way…\n\nIt is common for IQ to enter conversations as a throwaway line in discussion of AI.\n\nConfronting scientific racism in psychology: Lessons from evolutionary biology and genetics.\nHow White nationalists mobilize genetics: From genetic ancestry and human biodiversity to counterscience and metapolitics\nScientific Racism and North American Psychology"
+  },
+  {
+    "objectID": "00_turing.rjs.html#thinkpairshare-1",
+    "href": "00_turing.rjs.html#thinkpairshare-1",
+    "title": "Ada & Alan",
+    "section": "Think/Pair/Share",
+    "text": "Think/Pair/Share\n✅ Think for a minute about how you define intelligence.\n\nIs a crow who can solve a maze and get at some food intelligent?\nIs a traffic light intelligent?\nIs an ecosystem intelligent?\nIs a character in a novel or play?"
+  },
+  {
+    "objectID": "00_turing.rjs.html#the-turing-test",
+    "href": "00_turing.rjs.html#the-turing-test",
+    "title": "Ada & Alan",
+    "section": "The Turing Test",
+    "text": "The Turing Test\n\nWhen speaking about AI we need to have some way to tell if we have created a truly intelligent system.\nAlan Turing proposed a way called a Turing Test, which also acts like a definition of intelligence.\n\nAlan Turing the 🐐\n\nThe test compares a given system to something inherently intelligent - a real human being, and because any automatic comparison can be bypassed by a computer program, we use a human interrogator."
+  },
+  {
+    "objectID": "00_turing.rjs.html#aside-on-turing",
+    "href": "00_turing.rjs.html#aside-on-turing",
+    "title": "Ada & Alan",
+    "section": "Aside on Turing",
+    "text": "Aside on Turing\n\nTuring, by cracking the enigma code used by Nazi war criminals, can be regarded as almost single-handedly winning the Western front for the allies in WWII.\nTuring was prosecuted by the British Empire for his sexuality until his death at 41 in 1953.\nAsk me how I feel about this but not during class."
+  },
+  {
+    "objectID": "00_turing.rjs.html#eugene-goostman",
+    "href": "00_turing.rjs.html#eugene-goostman",
+    "title": "Ada & Alan",
+    "section": "Eugene Goostman",
+    "text": "Eugene Goostman\n\nOne path to intelligence? Cheat!\n\n\nA chat-bot called Eugene Goostman, developed in St. Petersburg, came close to passing the Turing test in 2014 by using a clever personality trick. It announced up front that it was a 13-year old Ukrainian boy, which would explain the lack of knowledge and some discrepancies in the text. The bot convinced 30% of the judges that it was human after a 5 minute dialogue, a metric that Turing believed a machine would be able to pass by 2000. However, one should understand that this does not indicate that we have created an intelligent system, or that a computer system has fooled the human interrogator - the system didn’t fool the humans, but rather the bot creators did!\n\n✅ Have you ever been fooled by a chat bot into thinking that you are speaking to a human? How did it convince you?"
+  },
+  {
+    "objectID": "00_turing.rjs.html#syllabus",
+    "href": "00_turing.rjs.html#syllabus",
+    "title": "Ada & Alan",
+    "section": "Syllabus",
+    "text": "Syllabus\n\nBring a computer with internet access on Wednesday.\nJoin the Discord - I owe you an email.\nCheck out the syllabus"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI 101",
+    "section": "",
+    "text": "AI 101 “Understanding AI”\n\nA non-technical survey semester over:\n\nSome trends in AI use\nSome historical conversations around AI\nSome technical background in implementing minimal AI\n\nTaught this year via Google Colab.\n\nIt’s fast (it’s not)\nIt’s free (to us for now)\nIt’s fun (trust me)\n\n\n\nTTh 0940-1110\n\n\nProf. Calvin\n\n\nSyllabus\n\nSyllabus link\n\n\n\n\nCalendar\n\n\n\nWeek\nDate (T)\nLecture (T)\nLab (Th)\n\n\n\n\n0x0\n01/11\nAda & Alan\nTuring’s Test\n\n\n0x1\n01/18\nPython\nColab\n\n\n0x2\n01/25\n(Un)supervision\nDichotomy\n\n\n0x3\n02/01\nRegression\n\\(n\\)D\n\n\n0x4\n02/08\nClassification\nDecision tree\n\n\n0x5\n02/15\nNightmare\nThinking Game\n\n\n0x6\n02/22\nGraphs\nSudoku\n\n\n0x7\n03/01\nNeural\nWeights\n\n\n0x8\n03/08\nPerceptron\nMulti-class\n\n\n0x9\n03/15\nMatrix\nObject\n\n\n0bX\n03/22\nNone\nNone\n\n\n0xA\n03/29\nLearning\nTraining\n\n\n0xB\n04/05\nNone\nPoetry\n\n\n0xC\n04/12\nXOR\nCompression\n\n\n0xD\n04/19\nCloud\nPerspectives\n\n\n0xE\n04/26\nMarkov\nNone\n\n\n\n*The final is described here and is due onday, May 3rd, at 11:00 am.\n\n\nRecordings\nI have an embed below that I’m a little suspicious of… here is a URL link to the class playlist, or you can just click on the box below.\n\nhttps://www.youtube.com/playlist?list=PLJqm_U0Hk230"
+  }
+]
