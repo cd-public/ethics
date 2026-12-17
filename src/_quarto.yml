@@ -3,13 +3,13 @@ project:
     output-dir: ../
 
 website:
-    title: "AI 101"
+    title: "D352"
     sidebar:
         contents: auto
     search: true
     page-navigation: true
 
-subtitle: "AI 101"
+subtitle: "D352"
 
 format:
     html:

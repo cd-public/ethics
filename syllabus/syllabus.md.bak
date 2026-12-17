@@ -1,23 +1,22 @@
 ---
 author:
 - Calvin Deutschbein
-date: Spring 2025
-title: AI 101 
-subtitle: Understanding AI
+title: DATA 352W
+subtitle: Ethics/Teamwork/Communication
 format: typst 
 ---
 
 |||
   |:--------------------------------------------|---------------------------------------------------------------------------:|
  | [ckdeutschbein@willamette.edu](ckdeutschbein@willamette.edu) | [cd-public.github.io/](https://cd-public.github.io/)|
- | Office Hours: TTh 1110-1310                               |                            Lecture: TTh 09401110   |
-| Office: Ford 307, Discord |                                                                                       Classroom: Ford Hall 102 |
+ | Office Hours: TTh 1110-1310                               |                            Lecture: TTh 1450-1620   |
+| Office: Ford 307, Discord |                                                                                       Classroom: Eaton Hall 211 |
 
 # Course Description 
 
 ## AI-101 
 
-The promise of artificial intelligence has captured the collective imaginations of millions of people. Can machines think? What does it mean to be intelligent? What's next? Guided by student inquiry, we will learn how to construct thinking - or the appearance thereof - from following basic instructions. Using simple problems from games, image recognition, and text prediction, we will develop simple models that capture the ideas of the most advanced AI models.. With this shared experience, we will be able to reflect more thoughtfully on the implications of artificial intelligence on the self, culture, and society.
+Scientists with backgrounds in data and computing face both novel challenges in ethics, teamwork, and communication and existing challenges in novel contexts. Human-centered scientists must be able to analyze, act upon, and argue in support of ethical use of technologies. Topics will include labor policies including hiring practices and workplace non-discrimination, tech monopolies and their global impact, open source projects and datasets (namely Github), socially responsible research, and accessibility of technologies. To develop a vocabulary to advocate and collaborate, students will collaboratively prepare technical reports and presentations and build technical blog posts with embedded data/computing resources and visualizations.
 
 # About Me
 
@@ -26,7 +25,7 @@ Calvin Deutschbein is an assistant professor of computer science.
 # Required Materials 
 
 Required materials for a given class will be available on the [course
-webpage](https://cd-public.github.io/ai101/). All course materials will
+webpage](https://cd-public.github.io/ethics/). All course materials will
 be made available at no cost to the student.
 
 # Accessability 
@@ -40,28 +39,28 @@ better!
 
 # Course Objectives {#course-objectives .unnumbered}
 
--   Learn about the architectures of modern artifical intelligence and machine learning technologies.
+-   AI Ethics
 
--   Understand the importance of representation of text and image when interfacing with computers.
+-   Engineering Ethics
 
--   Describe some ethical and historical context for modern artifical intelligence services.
+-   Technical Writing
 
--   Apply understanding of design decision in AI technologies to efficiently use or articulate the limitations of these technologies.
+-   Scientific Publication
 
 # Course Structure 
 
-The course will be composed of lecture, labs, and homework.
+The course will be composed of lecture and in-class work on technical writing and scientific publication applied to AI and engineering ethics.
 
 ## Class Structure 
 
 Classes are scheduled twice weekly. The lecture
-schedule is on the [course webpage](https://cd-public.github.io/ai101).
+schedule is on the [course webpage](https://cd-public.github.io/ethics).
 
 ## Feedback and Grading 
 
 ### Grading Scale 
 
-This course will be ungraded.  I am opinion-gifted with respect to AI topics, and do not want a grader/gradee relationship to influence how you engage with the class, but I do want you *to* engage with the class.
+This course will be ungraded.  I do not want a grader/gradee relationship to influence how you engage with the class, but I do want you *to* want engage with the class.
 
 * **Students will begin the course with a grade of an "A"**
     * Students will be expected to attend class.

@@ -1,0 +1,59 @@
+---
+title: Ethics
+author: ""
+subtitle: ""
+format: html
+---
+
+
+# DATA-352W Ethics/Teamwork/Communication
+
+- A non-technical survey semester over:
+    - Some trends in AI use
+    - Some historical conversations around AI
+    - Some technical background in implementing minimal AI
+- Taught this year via Quarto.
+    - It's fast (it's not)
+    - It's free (to us for now)
+    - It's fun (trust me)
+
+### TTh 1450-1620
+
+### [Prof. Calvin](mailto:ckdeutschbein@willamette.edu)
+
+### Syllabus
+
+- [Syllabus link](syllabus/syllabus.pdf)
+
+# Calendar
+
+|Week|Date|Topic|
+|:--:|:---|:----|
+|0x0|01/11|[Git](00_git.qmd)|
+|0x1|01/18|[Shell](01_shell.qmd)|
+|0x2|01/25|[Neovim](02_neovim.qmd)|
+|0x3|02/01|[Markdown](03_md.qmd)|
+|0x4|02/08|[Quarto](04_quarto.qmd)|
+|0x5|02/15|[$\LaTeX$](05_tex.qmd)|
+|0x6|02/22|[HTML](06_html.qmd)|
+|0x7|03/01|[CSS](07_css.qmd)|
+|0x8|03/08|[.js](08_js.qmd)|
+|0x9|03/15|[Dashboards]()|
+|0bX|03/22|[`None`](https://events.willamette.edu/e/7764)|
+|0xA|03/29|[Goodrich]()|
+|0xB|04/05|[`None`](https://events.willamette.edu/e/7764)|
+|0xC|04/12|[Parrots]()|
+|0xD|04/19|[STE](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf)|
+|0xE|04/26|[Models]()|
+
+*The final is described [here](Z_final.qmd) and is due [Monday, May 3rd, at 11:00 am](https://my.willamette.edu/site/registrar/info/mywu-summative-evaluations).
+
+# Recordings
+
+*Placeholder for now*
+
+I have an embed below that I'm a little suspicious of... here is a URL link to the class playlist, or you can just click on the box below.
+
+> [https://www.youtube.com/playlist?list=PLJqm_U0Hk230](https://www.youtube.com/playlist?list=PLJqm_U0Hk230)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=jcSmRBfQ8uUWEms6&amp;list=PLJqm_U0Hk230" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

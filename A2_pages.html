@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>a2_pages – AI 101</title>
+<title>a2_pages – D352</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -130,7 +130,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">AI 101</a> 
+      <a href="./">D352</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -142,8 +142,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./00_turing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ada &amp; Alan</span></a>
+  <a href="./00_git.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Git</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_shell.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Shell</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -154,32 +160,38 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./03_shell.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Shell</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./04_git.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Git</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./07_md.html" class="sidebar-item-text sidebar-link">
+  <a href="./03_md.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Markdown</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./0D_tex.html" class="sidebar-item-text sidebar-link">
+  <a href="./04_quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quarto</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_tex.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">LaTeX</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./0E_quarto.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Quarto</span></a>
+  <a href="./06_html.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">📺 Content!</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_css.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🖼 Art!</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_js.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🎭 Scripts!</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -269,7 +281,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<p class="subtitle lead">AI 101</p>
+<p class="subtitle lead">D352</p>
 </div>
 
 
@@ -315,11 +327,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li>A GitHub account.
 <ul>
-<li><a href="./04_git.html">Git</a></li>
+<li><a href="04_git.qmd">Git</a></li>
 </ul></li>
 <li>An HTML file.
 <ul>
-<li><a href="./0E_quarto.html">Quarto</a></li>
+<li><a href="0E_quarto.qmd">Quarto</a></li>
 </ul></li>
 </ul>
 </section>
@@ -330,7 +342,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Create a repository.
 <ul>
 <li>GitHub: <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories">About repositories</a></li>
-<li>This class: <a href="./04_git.html#repositories">Repositories</a></li>
+<li>This class: <a href="04_git.qmd#repositories">Repositories</a></li>
 </ul></li>
 <li>Add an HTML file to the repository.</li>
 <li>Configure the repository to publish to GitHub Pages.</li>
@@ -338,7 +350,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="step-1" class="level2">
 <h2 class="anchored" data-anchor-id="step-1">Step 1</h2>
 <ul>
-<li>Already covered in <a href="./04_git.html#repositories">Git - Repositories</a>
+<li>Already covered in <a href="04_git.qmd#repositories">Git - Repositories</a>
 <ul>
 <li>Follow until you have an <code>index.qmd</code> on GitHub.com</li>
 </ul></li>
@@ -358,7 +370,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="step-2" class="level2">
 <h2 class="anchored" data-anchor-id="step-2">Step 2</h2>
 <ul>
-<li>Already covered in <a href="./0E_quarto.html#essentials">Quarto - Essentials</a>
+<li>Already covered in <a href="0E_quarto.qmd#essentials">Quarto - Essentials</a>
 <ul>
 <li>Follow until you have an <code>index.qmd</code> on GitHub.com</li>
 </ul></li>
@@ -366,7 +378,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li>Include <code>embed-resources: true</code> in your YAML header.
 <ul>
-<li><a href="./0E_quarto.html#easy-mode">Quarto - Easy Mode</a></li>
+<li><a href="0E_quarto.qmd#easy-mode">Quarto - Easy Mode</a></li>
 </ul></li>
 <li>Double check you have a file named <code>index.html</code>
 <ul>
@@ -455,7 +467,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>We connect to the remote as follows…
 <ul>
 <li>You may encounter authentication issues depending on how you set up your account last time.</li>
-<li>This assumes you completed <a href="./04_git.html#ssh">Git - ssh</a></li>
+<li>This assumes you completed <a href="04_git.qmd#ssh">Git - ssh</a></li>
 </ul></li>
 </ul>
 </section>
