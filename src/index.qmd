@@ -9,9 +9,10 @@ format: html
 # DATA-352W Ethics/Teamwork/Communication
 
 - A non-technical survey semester over:
-    - Some trends in AI use
-    - Some historical conversations around AI
-    - Some technical background in implementing minimal AI
+    - AI Ethics
+    - Engineering Ethics
+    - Technical Writing
+    - Scientific Publication
 - Taught this year via Quarto.
     - It's fast (it's not)
     - It's free (to us for now)
